@@ -4,23 +4,23 @@ class Exmd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/michaelishri/exmd/releases/download/v0.15.0/exmd-darwin-arm64.tar.gz"
-      sha256 "60ec54c9ecea1f467fe5a023957dfae957a6332741995e8883818f7625c5c28f"
+      url "https://github.com/michaelishri/exmd/releases/download/v0.16.0/exmd-darwin-arm64.tar.gz"
+      sha256 "c5fb0d7ea3c85f8df63999b3cd6f5d881bc4e316b1c576d7a3562351ac6e07a7"
     end
     on_intel do
-      url "https://github.com/michaelishri/exmd/releases/download/v0.15.0/exmd-darwin-amd64.tar.gz"
-      sha256 "93cb8a25d66daee4c2f64b99bee53839574ab1ada7bd68143fe8c62081e94cd8"
+      url "https://github.com/michaelishri/exmd/releases/download/v0.16.0/exmd-darwin-amd64.tar.gz"
+      sha256 "242519d3d31d698fa3ee7068709380bd7083b8c2623ad0e2d738ccc1688e8f3a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/michaelishri/exmd/releases/download/v0.15.0/exmd-linux-arm64.tar.gz"
-      sha256 "3a01ce588bf3d209a59b7cb0c69392b30d7631eb2e416029fdb9a2aa1a4cc032"
+      url "https://github.com/michaelishri/exmd/releases/download/v0.16.0/exmd-linux-arm64.tar.gz"
+      sha256 "81edee09bf708532013a2550fa48c4dcc0fa74b935429294ed893590c00c5b8d"
     end
     on_intel do
-      url "https://github.com/michaelishri/exmd/releases/download/v0.15.0/exmd-linux-amd64.tar.gz"
-      sha256 "932bcfd52b177fdc901a99b96b67285a84c219a78c4e15d40f766eefe4e1ccac"
+      url "https://github.com/michaelishri/exmd/releases/download/v0.16.0/exmd-linux-amd64.tar.gz"
+      sha256 "feb387a02373172955c8b52473d5ebb68cbdb6aef51152af5cc57b766c02ceaa"
     end
   end
 
