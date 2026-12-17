@@ -68,6 +68,23 @@ jobs:
           plutil -lint "$appdir/Cast.app/Contents/Info.plist"
           brew uninstall --cask "$TAP_NAME/cast-desktop"
 
+      - name: Smoke-test the Scheduler cask
+        if: github.event_name == 'pull_request' && runner.os == 'macOS'
+        env:
+          TAP_NAME: ${{ steps.set-up-homebrew.outputs.tap-name }}
+        run: |
+          appdir="$RUNNER_TEMP/scheduler-cask-apps"
+          brew fetch --cask "$TAP_NAME/scheduler"
+          brew install --cask --appdir="$appdir" "$TAP_NAME/scheduler"
+          test -x "$appdir/Scheduler.app/Contents/MacOS/Scheduler"
+          test -x "$appdir/Scheduler.app/Contents/MacOS/scheduler-mcp"
+          codesign --verify --deep --strict "$appdir/Scheduler.app"
+          plutil -lint "$appdir/Scheduler.app/Contents/Info.plist"
+          spctl --status || true
+          xattr "$appdir/Scheduler.app" || true
+          "$appdir/Scheduler.app/Contents/MacOS/scheduler-mcp" --help
+          brew uninstall --cask "$TAP_NAME/scheduler"
+
       - name: Upload bottles as artifact
         if: always() && github.event_name == 'pull_request'
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
