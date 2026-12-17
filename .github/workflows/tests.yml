@@ -69,7 +69,7 @@ jobs:
           brew uninstall --cask "$TAP_NAME/cast-desktop"
 
       - name: Smoke-test the Scheduler cask
-        if: github.event_name == 'pull_request' && runner.os == 'macOS'
+        if: github.event_name == 'pull_request' && runner.os == 'macOS' && runner.arch == 'ARM64'
         env:
           TAP_NAME: ${{ steps.set-up-homebrew.outputs.tap-name }}
         run: |
@@ -80,8 +80,6 @@ jobs:
           test -x "$appdir/Scheduler.app/Contents/MacOS/scheduler-mcp"
           codesign --verify --deep --strict "$appdir/Scheduler.app"
           plutil -lint "$appdir/Scheduler.app/Contents/Info.plist"
-          spctl --status || true
-          xattr "$appdir/Scheduler.app" || true
           "$appdir/Scheduler.app/Contents/MacOS/scheduler-mcp" --help
           brew uninstall --cask "$TAP_NAME/scheduler"
 

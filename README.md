@@ -38,7 +38,7 @@ Cast documentation and source code live at
 ## Install Scheduler
 
 Scheduler is a macOS app that runs your scripts on a schedule and shows their
-output:
+output. It needs a Mac with Apple silicon:
 
 ```sh
 brew install --cask michaelishri/tap/scheduler
