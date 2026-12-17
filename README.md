@@ -35,6 +35,25 @@ cask "cast-desktop"
 Cast documentation and source code live at
 [michaelishri/cast-rs](https://github.com/michaelishri/cast-rs).
 
+## Install Scheduler
+
+Scheduler is a macOS app that runs your scripts on a schedule and shows their
+output:
+
+```sh
+brew install --cask michaelishri/tap/scheduler
+```
+
+In a `Brewfile`:
+
+```ruby
+tap "michaelishri/tap"
+cask "scheduler"
+```
+
+See the [Scheduler repository](https://github.com/michaelishri/scheduler) for
+what it does and how to connect an agent to it over MCP.
+
 ## Install exmd
 
 ```sh
