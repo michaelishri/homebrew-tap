@@ -41,8 +41,12 @@ Scheduler is a macOS app that runs your scripts on a schedule and shows their
 output. It needs a Mac with Apple silicon:
 
 ```sh
+brew trust --cask michaelishri/tap/scheduler
 brew install --cask michaelishri/tap/scheduler
 ```
+
+The first line tells Homebrew that you trust this cask, which it asks for
+before it installs anything from outside its own collection.
 
 In a `Brewfile`:
 
