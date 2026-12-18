@@ -1,6 +1,6 @@
 cask "guacamole-rc" do
-  version "1.0.3"
-  sha256 "af4a8ba39d70443de948a7ae2827897bcdd7c9698dce8cd5ece195d44d003932"
+  version "1.0.4"
+  sha256 "52223f4881db77fa7f7a98d5e9f1173fcba6cb21c11faf51c793a9de767af28c"
 
   url "https://github.com/michaelishri/guacamole-rc/releases/download/v#{version}/guacamole.rayext"
   name "Guacamole for Raycast"
