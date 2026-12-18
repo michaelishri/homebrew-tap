@@ -58,6 +58,23 @@ cask "scheduler"
 See the [Scheduler repository](https://github.com/michaelishri/scheduler) for
 what it does and how to connect an agent to it over MCP.
 
+## Install Guacamole for Raycast
+
+Guacamole is a Raycast extension for connecting to Apache Guacamole
+hosts (RDP, SSH, VNC, Telnet, Kubernetes) with TOTP MFA, multiple
+instances, and recent-host history:
+
+```sh
+brew trust --cask michaelishri/tap/guacamole-rc
+brew install --cask michaelishri/tap/guacamole-rc
+```
+
+Then open Raycast, run **Import Extension**, and select the
+downloaded `guacamole.rayext` file shown by the install caveats.
+Requires Raycast and a reachable Apache Guacamole instance.
+See the [Guacamole for Raycast repository](https://github.com/michaelishri/guacamole-rc)
+for setup and usage.
+
 ## Install exmd
 
 ```sh
