@@ -1,6 +1,6 @@
 cask "scheduler" do
-  version "0.3.0"
-  sha256 "f4e2ac0d368276dd5d0245959eace1c2faf5f9a9d3deb6d2b1b9a1d58e9a4c1d"
+  version "0.3.1"
+  sha256 "252b030d83d276d790253693df208d85ce248977139753f8a1dc57f8aa25a008"
 
   url "https://github.com/michaelishri/scheduler/releases/download/v#{version}/Scheduler-#{version}.zip"
   name "Scheduler"
